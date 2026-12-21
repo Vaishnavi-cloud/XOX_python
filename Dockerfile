@@ -4,7 +4,7 @@ FROM python:3.9-slim
 WORKDIR /app
 # Install the libraries first
 COPY req.txt .
-RUN pip install --no-cache-dir -r requirements.txt
+RUN pip install --no-cache-dir -r req.txt
 # Copy the rest of the code
 COPY . .
 # Start the game
